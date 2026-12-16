@@ -1,0 +1,26 @@
+C:\Users\محمد\source\repos\Library Management System API\LibraryManagement.DAL\bin\Debug\net8.0\LibraryManagement.DAL.deps.json
+C:\Users\محمد\source\repos\Library Management System API\LibraryManagement.DAL\bin\Debug\net8.0\LibraryManagement.DAL.dll
+C:\Users\محمد\source\repos\Library Management System API\LibraryManagement.DAL\bin\Debug\net8.0\LibraryManagement.DAL.pdb
+C:\Users\محمد\source\repos\Library Management System API\LibraryManagement.DAL\obj\Debug\net8.0\LibraryManagement.DAL.csproj.AssemblyReference.cache
+C:\Users\محمد\source\repos\Library Management System API\LibraryManagement.DAL\obj\Debug\net8.0\LibraryManagement.DAL.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\محمد\source\repos\Library Management System API\LibraryManagement.DAL\obj\Debug\net8.0\LibraryManagement.DAL.AssemblyInfoInputs.cache
+C:\Users\محمد\source\repos\Library Management System API\LibraryManagement.DAL\obj\Debug\net8.0\LibraryManagement.DAL.AssemblyInfo.cs
+C:\Users\محمد\source\repos\Library Management System API\LibraryManagement.DAL\obj\Debug\net8.0\LibraryManagement.DAL.csproj.CoreCompileInputs.cache
+C:\Users\محمد\source\repos\Library Management System API\LibraryManagement.DAL\obj\Debug\net8.0\LibraryManagement.DAL.dll
+C:\Users\محمد\source\repos\Library Management System API\LibraryManagement.DAL\obj\Debug\net8.0\refint\LibraryManagement.DAL.dll
+C:\Users\محمد\source\repos\Library Management System API\LibraryManagement.DAL\obj\Debug\net8.0\LibraryManagement.DAL.pdb
+C:\Users\محمد\source\repos\Library Management System API\LibraryManagement.DAL\obj\Debug\net8.0\ref\LibraryManagement.DAL.dll
+C:\Users\محمد\source\repos\LibraryManagementSystem-EFCore\LibraryManagement.DAL\bin\Debug\net8.0\LibraryManagement.DAL.deps.json
+C:\Users\محمد\source\repos\LibraryManagementSystem-EFCore\LibraryManagement.DAL\bin\Debug\net8.0\LibraryManagement.DAL.runtimeconfig.json
+C:\Users\محمد\source\repos\LibraryManagementSystem-EFCore\LibraryManagement.DAL\bin\Debug\net8.0\LibraryManagement.DAL.dll
+C:\Users\محمد\source\repos\LibraryManagementSystem-EFCore\LibraryManagement.DAL\bin\Debug\net8.0\LibraryManagement.DAL.pdb
+C:\Users\محمد\source\repos\LibraryManagementSystem-EFCore\LibraryManagement.DAL\obj\Debug\net8.0\LibraryManagement.DAL.csproj.AssemblyReference.cache
+C:\Users\محمد\source\repos\LibraryManagementSystem-EFCore\LibraryManagement.DAL\obj\Debug\net8.0\LibraryManagement.DAL.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\محمد\source\repos\LibraryManagementSystem-EFCore\LibraryManagement.DAL\obj\Debug\net8.0\LibraryManagement.DAL.AssemblyInfoInputs.cache
+C:\Users\محمد\source\repos\LibraryManagementSystem-EFCore\LibraryManagement.DAL\obj\Debug\net8.0\LibraryManagement.DAL.AssemblyInfo.cs
+C:\Users\محمد\source\repos\LibraryManagementSystem-EFCore\LibraryManagement.DAL\obj\Debug\net8.0\LibraryManagement.DAL.csproj.CoreCompileInputs.cache
+C:\Users\محمد\source\repos\LibraryManagementSystem-EFCore\LibraryManagement.DAL\obj\Debug\net8.0\LibraryManagement.DAL.dll
+C:\Users\محمد\source\repos\LibraryManagementSystem-EFCore\LibraryManagement.DAL\obj\Debug\net8.0\refint\LibraryManagement.DAL.dll
+C:\Users\محمد\source\repos\LibraryManagementSystem-EFCore\LibraryManagement.DAL\obj\Debug\net8.0\LibraryManagement.DAL.pdb
+C:\Users\محمد\source\repos\LibraryManagementSystem-EFCore\LibraryManagement.DAL\obj\Debug\net8.0\LibraryManagement.DAL.genruntimeconfig.cache
+C:\Users\محمد\source\repos\LibraryManagementSystem-EFCore\LibraryManagement.DAL\obj\Debug\net8.0\ref\LibraryManagement.DAL.dll
