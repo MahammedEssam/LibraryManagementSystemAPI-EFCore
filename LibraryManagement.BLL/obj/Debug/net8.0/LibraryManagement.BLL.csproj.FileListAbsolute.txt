@@ -1,0 +1,30 @@
+C:\Users\محمد\source\repos\Library Management System API\LibraryManagement.BLL\bin\Debug\net8.0\LibraryManagement.BLL.deps.json
+C:\Users\محمد\source\repos\Library Management System API\LibraryManagement.BLL\bin\Debug\net8.0\LibraryManagement.BLL.dll
+C:\Users\محمد\source\repos\Library Management System API\LibraryManagement.BLL\bin\Debug\net8.0\LibraryManagement.BLL.pdb
+C:\Users\محمد\source\repos\Library Management System API\LibraryManagement.BLL\bin\Debug\net8.0\LibraryManagement.DAL.dll
+C:\Users\محمد\source\repos\Library Management System API\LibraryManagement.BLL\bin\Debug\net8.0\LibraryManagement.DAL.pdb
+C:\Users\محمد\source\repos\Library Management System API\LibraryManagement.BLL\obj\Debug\net8.0\LibraryManagement.BLL.csproj.AssemblyReference.cache
+C:\Users\محمد\source\repos\Library Management System API\LibraryManagement.BLL\obj\Debug\net8.0\LibraryManagement.BLL.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\محمد\source\repos\Library Management System API\LibraryManagement.BLL\obj\Debug\net8.0\LibraryManagement.BLL.AssemblyInfoInputs.cache
+C:\Users\محمد\source\repos\Library Management System API\LibraryManagement.BLL\obj\Debug\net8.0\LibraryManagement.BLL.AssemblyInfo.cs
+C:\Users\محمد\source\repos\Library Management System API\LibraryManagement.BLL\obj\Debug\net8.0\LibraryManagement.BLL.csproj.CoreCompileInputs.cache
+C:\Users\محمد\source\repos\Library Management System API\LibraryManagement.BLL\obj\Debug\net8.0\LibraryM.DBDC1626.Up2Date
+C:\Users\محمد\source\repos\Library Management System API\LibraryManagement.BLL\obj\Debug\net8.0\LibraryManagement.BLL.dll
+C:\Users\محمد\source\repos\Library Management System API\LibraryManagement.BLL\obj\Debug\net8.0\refint\LibraryManagement.BLL.dll
+C:\Users\محمد\source\repos\Library Management System API\LibraryManagement.BLL\obj\Debug\net8.0\LibraryManagement.BLL.pdb
+C:\Users\محمد\source\repos\Library Management System API\LibraryManagement.BLL\obj\Debug\net8.0\ref\LibraryManagement.BLL.dll
+C:\Users\محمد\source\repos\LibraryManagementSystem-EFCore\LibraryManagement.BLL\bin\Debug\net8.0\LibraryManagement.BLL.deps.json
+C:\Users\محمد\source\repos\LibraryManagementSystem-EFCore\LibraryManagement.BLL\bin\Debug\net8.0\LibraryManagement.BLL.dll
+C:\Users\محمد\source\repos\LibraryManagementSystem-EFCore\LibraryManagement.BLL\bin\Debug\net8.0\LibraryManagement.BLL.pdb
+C:\Users\محمد\source\repos\LibraryManagementSystem-EFCore\LibraryManagement.BLL\bin\Debug\net8.0\LibraryManagement.DAL.dll
+C:\Users\محمد\source\repos\LibraryManagementSystem-EFCore\LibraryManagement.BLL\bin\Debug\net8.0\LibraryManagement.DAL.pdb
+C:\Users\محمد\source\repos\LibraryManagementSystem-EFCore\LibraryManagement.BLL\obj\Debug\net8.0\LibraryManagement.BLL.csproj.AssemblyReference.cache
+C:\Users\محمد\source\repos\LibraryManagementSystem-EFCore\LibraryManagement.BLL\obj\Debug\net8.0\LibraryManagement.BLL.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\محمد\source\repos\LibraryManagementSystem-EFCore\LibraryManagement.BLL\obj\Debug\net8.0\LibraryManagement.BLL.AssemblyInfoInputs.cache
+C:\Users\محمد\source\repos\LibraryManagementSystem-EFCore\LibraryManagement.BLL\obj\Debug\net8.0\LibraryManagement.BLL.AssemblyInfo.cs
+C:\Users\محمد\source\repos\LibraryManagementSystem-EFCore\LibraryManagement.BLL\obj\Debug\net8.0\LibraryManagement.BLL.csproj.CoreCompileInputs.cache
+C:\Users\محمد\source\repos\LibraryManagementSystem-EFCore\LibraryManagement.BLL\obj\Debug\net8.0\LibraryM.DBDC1626.Up2Date
+C:\Users\محمد\source\repos\LibraryManagementSystem-EFCore\LibraryManagement.BLL\obj\Debug\net8.0\LibraryManagement.BLL.dll
+C:\Users\محمد\source\repos\LibraryManagementSystem-EFCore\LibraryManagement.BLL\obj\Debug\net8.0\refint\LibraryManagement.BLL.dll
+C:\Users\محمد\source\repos\LibraryManagementSystem-EFCore\LibraryManagement.BLL\obj\Debug\net8.0\LibraryManagement.BLL.pdb
+C:\Users\محمد\source\repos\LibraryManagementSystem-EFCore\LibraryManagement.BLL\obj\Debug\net8.0\ref\LibraryManagement.BLL.dll
